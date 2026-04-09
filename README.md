@@ -37,12 +37,8 @@ cp .env.example .env
 ```
 Edite o arquivo `.env`:
 ```env
-PORT=3000
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=orders_db
-DB_USER=postgres
-DB_PASS=acesso23
+DB_PASSWORD=your_password_here
+API_KEY=your_api_key_here
 ```
 
 ### 5. Inicie o servidor
